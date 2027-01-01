@@ -14,9 +14,13 @@
 👩‍💻 About Me
 
 🎓 Computer Science & Engineering graduate.
+
 💻 Exploring Python Development and Full-Stack Engineering.
+
 🌱 Currently learning advanced AI concepts and modern development technologies.
+
 🚀 Passionate about building practical, real-world applications.
+
 🎯 Always learning, exploring and improving.
 
 ---
