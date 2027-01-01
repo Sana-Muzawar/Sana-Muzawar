@@ -2,11 +2,14 @@
 
 # Hi, I'm Sana Muzawar 👋
 
-Python Developer | AI/ML Enthusiast | Machine Learning
+<strong>Python Developer | AI/ML Enthusiast | Machine Learning</strong>
 
-*Building intelligent solutions, exploring emerging technologies, and turning ideas into impactful projects.*
+<strong>Building intelligent solutions, exploring emerging technologies, and turning ideas into impactful projects.</strong>
 
 </div>
+
+
+---
 
 👩‍💻 About Me
 
@@ -55,6 +58,7 @@ Python Developer | AI/ML Enthusiast | Machine Learning
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -69,6 +73,7 @@ Python Developer | AI/ML Enthusiast | Machine Learning
 
 ---
 
+
 🤝 Let's Connect
 
 I'm always happy to connect with developers, researchers, and open-source enthusiasts.
@@ -76,6 +81,6 @@ I'm always happy to connect with developers, researchers, and open-source enthus
 Open to research collaborations, learning opportunities, internships, and open-source contributions.
 
 <div align="center">
-**Between imagination and innovation** 💜
+<strong>💜 Between imagination and innovation 💜</strong>
 </div>
 
